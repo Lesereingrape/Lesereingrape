@@ -2,13 +2,13 @@
 
 **Two halves.** Below, the work I built and the work I landed in other people's projects. Every pull request in the second half is a commit that shipped upstream: a defect I reproduced first, the smallest fix I could defend, and the tests that pin the behaviour. Both halves are rendered from the GitHub API on a schedule, so neither can drift from what is actually public.
 
-**Focus** &middot; AI agent runtimes and their memory subsystems &middot; multi-agent orchestration &middot; MCP and tool plumbing &middot; multimodal agents &middot; Python
+**Focus** &middot; AI agent runtimes and their memory subsystems &middot; multi-agent orchestration &middot; MCP and tool plumbing &middot; multimodal agents &middot; inference runtimes and GPU kernel lowering &middot; Python
 
-<p align="left"> ![OWN LABS 16](https://img.shields.io/badge/OWN__LABS-16-bc8cff?style=flat-square&labelColor=1b1f24&color=bc8cff&logo=flask&logoColor=white) ![MERGED PRs 94](https://img.shields.io/badge/MERGED__PRs-94-4c8bf5?style=flat-square&labelColor=1b1f24&color=4c8bf5&logo=github&logoColor=white) ![COMPANY PROJECTS 12](https://img.shields.io/badge/COMPANY__PROJECTS-12-3fb950?style=flat-square&labelColor=1b1f24&color=3fb950&logo=building&logoColor=white) ![UPSTREAM STARS 731.5K](https://img.shields.io/badge/UPSTREAM__STARS-731.5K-e3b341?style=flat-square&labelColor=1b1f24&color=e3b341&logo=star&logoColor=white)</p>
+<p align="left"> ![OWN LABS 18](https://img.shields.io/badge/OWN__LABS-18-bc8cff?style=flat-square&labelColor=1b1f24&color=bc8cff&logo=flask&logoColor=white) ![MERGED PRs 94](https://img.shields.io/badge/MERGED__PRs-94-4c8bf5?style=flat-square&labelColor=1b1f24&color=4c8bf5&logo=github&logoColor=white) ![COMPANY PROJECTS 12](https://img.shields.io/badge/COMPANY__PROJECTS-12-3fb950?style=flat-square&labelColor=1b1f24&color=3fb950&logo=building&logoColor=white) ![UPSTREAM STARS 731.5K](https://img.shields.io/badge/UPSTREAM__STARS-731.5K-e3b341?style=flat-square&labelColor=1b1f24&color=e3b341&logo=star&logoColor=white)</p>
 
 ## Labs I built
 
-These 16 labs were each built from scratch and run on a laptop CPU. Every one is deterministic, offline and CI-tested, and every figure its README reports is re-derived by a test - from a committed artifact, or by re-running the CLI and byte-comparing the transcript - so no headline number in any of them is hand-typed; the measurement labs run several seeds and print the spread instead of a best run. The descriptions below are pulled live from each repository, so this table cannot rot either.
+These 18 labs were each built from scratch and, except where the hardware is the subject, run on a laptop CPU. Every one is deterministic, offline and CI-tested, and every figure its README reports is re-derived by a test - from a committed artifact, or by re-running the CLI and byte-comparing the transcript - so no headline number in any of them is hand-typed; the measurement labs run several seeds and print the spread instead of a best run. The GPU track is the one exception on a single axis: it cannot run without the accelerator, so every result there ships with the device, driver and toolchain that produced it. The descriptions below are pulled live from each repository, so this table cannot rot either.
 
 ### Post-training and alignment
 
@@ -45,6 +45,13 @@ These 16 labs were each built from scratch and run on a laptop CPU. Every one is
 | [consistency-lab](https://github.com/Lesereingrape/consistency-lab)<br><sub>Adaptive early-stopping self-consistency: a sequential stopping rule that halts CoT sampling once the vote is statistically decided, measured on the accuracy-vs-compute frontier vs fixed-N self-consistency. CPU-only, verifiable.</sub> | A sequential stopping rule for self-consistency: sample chains until the vote is statistically decided, then spend the chains you saved on the questions that are actually contested. |
 | [vlm-distill-bench](https://github.com/Lesereingrape/vlm-distill-bench)<br><sub>Reproducible CPU-only distillation & quantization benchmark for compact vision-language models on procedural mini-CLEVR. Real numbers, committed seeds, no downloads.</sub> | Distillation plus quantisation of a compact vision-language model on procedural mini-CLEVR, including the negative result that temperature-scaled KD can lose to plain cross-entropy at this scale. |
 | [system-one-lab](https://github.com/Lesereingrape/system-one-lab)<br><sub>CPU-only, multi-seed measurement of what an agent decision layer is sensitive to: a typed Choice/Score/Noul judge vs a prose judge vs a prompt-flattened control, on synthetic findings with an exact verifier.</sub> | Three judges over the same findings, separated only by what they can read: the control that is handed the evidence in its prompt still changes its answer when only the wording moves, and one global temperature turn makes the pooled error smaller by making the honest slice worse. |
+
+### Inference runtimes: kernel lowering and the retry loop above it
+
+| Repository | What it demonstrates |
+| --- | --- |
+| [triton-volta-repro](https://github.com/Lesereingrape/triton-volta-repro)<br><sub>A per-process probe of what Triton can lower on Volta: a lone fp16 tl.dot compiles, but the two steps online softmax needs - reducing over its result, and chaining into P@V - abort inside LLVM. Measured on a V100-32GB, with the vLLM mid-service abort it explains.</sub> | Four attention building blocks, each in its own process, because the failure is an LLVM abort rather than an exception: a lone fp16 tl.dot lowers on sm_70, but reducing over its result and chaining into P@V - the two steps online softmax is made of - both abort inside LLVM. The same layout error is what kills a running vLLM engine mid-service on a V100, four requests after it reports startup complete. |
+| [retry-audit](https://github.com/Lesereingrape/retry-audit)<br><sub>Find retry loops that re-send a request the server already accepted</sub> | A dependency-free AST checker for the failure mode behind three livekit/agents pull requests: a retry loop treats a response body it cannot parse as a request that never reached the server, so it re-POSTs a session the backend already accepted. Ground truth is livekit/agents at upstream/main - 13 findings in the 8 plugin files those three PRs touch, and each fix branch lowers only the share it actually fixes. |
 
 ## Merged into company-backed projects
 
@@ -184,21 +191,22 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 
 ## In review right now
 
-29 open pull requests of mine are waiting on a maintainer (3 more held back as draft). Only company-backed projects above 10,000 stars are listed here; the rest are counted in the line below.
+32 open pull requests of mine are waiting on a maintainer (3 more held back as draft). Only company-backed projects above 10,000 stars are listed here; the rest are counted in the line below.
 
 | Project | Stars | Open | Pull requests |
 | --- | ---: | ---: | --- |
 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 61.6K | 2 | [#7615](https://github.com/crewAIInc/crewAI/pull/7615) · [#7617](https://github.com/crewAIInc/crewAI/pull/7617) |
 | [run-llama/llama_index](https://github.com/run-llama/llama_index) | 53.2K | 2 | [#23244](https://github.com/run-llama/llama_index/pull/23244) · [#23248](https://github.com/run-llama/llama_index/pull/23248) |
+| [apache/airflow](https://github.com/apache/airflow) | 47.9K | 1 | [#78434](https://github.com/apache/airflow/pull/78434) |
 | [agno-agi/agno](https://github.com/agno-agi/agno) | 43.4K | 7 | [#10281](https://github.com/agno-agi/agno/pull/10281) · [#10287](https://github.com/agno-agi/agno/pull/10287) · [#10297](https://github.com/agno-agi/agno/pull/10297) · [#10301](https://github.com/agno-agi/agno/pull/10301) · [#10320](https://github.com/agno-agi/agno/pull/10320) · [#10323](https://github.com/agno-agi/agno/pull/10323) · [#10325](https://github.com/agno-agi/agno/pull/10325) |
-| [locustio/locust](https://github.com/locustio/locust) | 28.3K | 1 | [#3651](https://github.com/locustio/locust/pull/3651) |
+| [locustio/locust](https://github.com/locustio/locust) | 28.3K | 2 | [#3651](https://github.com/locustio/locust/pull/3651) · [#3652](https://github.com/locustio/locust/pull/3652) |
 | [confident-ai/deepeval](https://github.com/confident-ai/deepeval) | 20.0K | 4 | [#3377](https://github.com/confident-ai/deepeval/pull/3377) · [#3406](https://github.com/confident-ai/deepeval/pull/3406) · [#4007](https://github.com/confident-ai/deepeval/pull/4007) · [#4008](https://github.com/confident-ai/deepeval/pull/4008) |
 | [modelscope/ms-swift](https://github.com/modelscope/ms-swift) | 16.3K | 3 | [#10251](https://github.com/modelscope/ms-swift/pull/10251) · [#10264](https://github.com/modelscope/ms-swift/pull/10264) · [#10266](https://github.com/modelscope/ms-swift/pull/10266) |
-| [livekit/agents](https://github.com/livekit/agents) | 15.5K | 4 | [#7619](https://github.com/livekit/agents/pull/7619) · [#9067](https://github.com/livekit/agents/pull/9067) · [#9069](https://github.com/livekit/agents/pull/9069) · [#9070](https://github.com/livekit/agents/pull/9070) |
+| [livekit/agents](https://github.com/livekit/agents) | 15.5K | 5 | [#7619](https://github.com/livekit/agents/pull/7619) · [#9067](https://github.com/livekit/agents/pull/9067) · [#9069](https://github.com/livekit/agents/pull/9069) · [#9070](https://github.com/livekit/agents/pull/9070) · [#9071](https://github.com/livekit/agents/pull/9071) |
 
 **Also open, kept off the featured tables:** 6 pull requests across 3 projects &mdash; `HKUDS/nanobot`, `AstrBotDevs/AstrBot`, `mrexodia/ida-pro-mcp`. Company-backed work above 10,000 stars is what this page features; this line exists so the totals still add up.
 
 
 ---
 
-<sub>Rendered by [`scripts/build_readme.py`](scripts/build_readme.py) from the GitHub API &mdash; the lab table reads each repository's live description, the PR tables read the search API &mdash; and refreshed by [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml) &middot; record last changed 2026-12-08 04:20 UTC.</sub>
+<sub>Rendered by [`scripts/build_readme.py`](scripts/build_readme.py) from the GitHub API &mdash; the lab table reads each repository's live description, the PR tables read the search API &mdash; and refreshed by [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml) &middot; record last changed 2026-12-08 07:15 UTC.</sub>
