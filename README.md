@@ -4,11 +4,11 @@
 
 **Focus** &middot; AI agent runtimes and their memory subsystems &middot; multi-agent orchestration &middot; MCP and tool plumbing &middot; multimodal agents &middot; inference runtimes and GPU kernel lowering &middot; Python
 
-<p align="left"> ![OWN LABS 18](https://img.shields.io/badge/OWN__LABS-18-bc8cff?style=flat-square&labelColor=1b1f24&color=bc8cff&logo=flask&logoColor=white) ![MERGED PRs 97](https://img.shields.io/badge/MERGED__PRs-97-4c8bf5?style=flat-square&labelColor=1b1f24&color=4c8bf5&logo=github&logoColor=white) ![COMPANY PROJECTS 12](https://img.shields.io/badge/COMPANY__PROJECTS-12-3fb950?style=flat-square&labelColor=1b1f24&color=3fb950&logo=building&logoColor=white) ![UPSTREAM STARS 731.9K](https://img.shields.io/badge/UPSTREAM__STARS-731.9K-e3b341?style=flat-square&labelColor=1b1f24&color=e3b341&logo=star&logoColor=white)</p>
+<p align="left"> ![OWN LABS 19](https://img.shields.io/badge/OWN__LABS-19-bc8cff?style=flat-square&labelColor=1b1f24&color=bc8cff&logo=flask&logoColor=white) ![MERGED PRs 98](https://img.shields.io/badge/MERGED__PRs-98-4c8bf5?style=flat-square&labelColor=1b1f24&color=4c8bf5&logo=github&logoColor=white) ![COMPANY PROJECTS 12](https://img.shields.io/badge/COMPANY__PROJECTS-12-3fb950?style=flat-square&labelColor=1b1f24&color=3fb950&logo=building&logoColor=white) ![UPSTREAM STARS 732.0K](https://img.shields.io/badge/UPSTREAM__STARS-732.0K-e3b341?style=flat-square&labelColor=1b1f24&color=e3b341&logo=star&logoColor=white)</p>
 
 ## Labs I built
 
-These 18 labs were each built from scratch and, except where the hardware is the subject, run on a laptop CPU. Every one is deterministic, offline and CI-tested, and every figure its README reports is re-derived by a test - from a committed artifact, or by re-running the CLI and byte-comparing the transcript - so no headline number in any of them is hand-typed; the measurement labs run several seeds and print the spread instead of a best run. The GPU track is the one exception on a single axis: it cannot run without the accelerator, so every result there ships with the device, driver and toolchain that produced it. The descriptions below are pulled live from each repository, so this table cannot rot either.
+These 19 labs were each built from scratch and, except where the hardware is the subject, run on a laptop CPU. Every one is deterministic, offline and CI-tested, and every figure its README reports is re-derived by a test - from a committed artifact, or by re-running the CLI and byte-comparing the transcript - so no headline number in any of them is hand-typed; the measurement labs run several seeds and print the spread instead of a best run. The GPU track is the one exception on a single axis: it cannot run without the accelerator, so every result there ships with the device, driver and toolchain that produced it. The descriptions below are pulled live from each repository, so this table cannot rot either.
 
 ### Post-training and alignment
 
@@ -53,6 +53,12 @@ These 18 labs were each built from scratch and, except where the hardware is the
 | [triton-volta-repro](https://github.com/Lesereingrape/triton-volta-repro)<br><sub>Four attention building blocks, each in its own process: on Triton 3.2.0 a lone fp16 tl.dot lowers on Volta, but reducing over its result and chaining into P@V abort inside LLVM. Bisected across nine releases on a V100 - all four compile and compute correctly from 3.4.0.</sub> | The failure is an LLVM abort rather than an exception, so each variant runs in its own process - one interpreter would report the first death and silently lose the other three. torch was held at 2.6.0 while only Triton changed, which is what turned an accurate bug report into a closed one: the dependency chain is vllm 0.8.5 -> torch 2.6.0 -> triton 3.2.0, so a V100 owner has a version floor here rather than a workaround, and nothing was filed upstream, because no Triton release since 3.4.0 reproduces it. |
 | [retry-audit](https://github.com/Lesereingrape/retry-audit)<br><sub>Find retry loops that re-send a request the server already accepted</sub> | A dependency-free AST checker for the failure mode behind three livekit/agents pull requests and apache/airflow #78434: a retry treats a response body it cannot parse as a request that never reached the server, so it re-POSTs a resource the backend already accepted. It reads both spellings of that mistake - the hand-rolled loop, and the tenacity or backoff decorator that re-runs the whole function. Ground truth is livekit/agents at upstream/main: 13 findings in the 8 plugin files those PRs touch, each fix branch lowering only its own share, and a measured 5 POSTs to 1 on airflow's released Dataprep hook. Forty-two more trees (84,238 files) were swept with the shipped --stats counter, and the report says what each zero means rather than only where it found something: airflow's 490 retry loops and 44 retry-named decorators produce findings in one file; ray's 403 POST and 14 PATCH sites sit behind retries narrowed to BrokenPipeError or aimed at reads; openai-python re-sends only on a status it already read, and parses the body after the loop returns. The pass also counts what it refuses: 61,325 mock.patch sites across those trees are attribute patching, not HTTP PATCH, and separating them is what keeps a test suite from drowning a real finding. |
 
+### Terminal output correctness
+
+| Repository | What it demonstrates |
+| --- | --- |
+| [rich-eaten-brackets](https://github.com/Lesereingrape/rich-eaten-brackets)<br><sub>Find the square brackets Rich deletes from a CLI's own messages, before a user has to.</sub> | Rich's tag regex accepts an opener only when its first character is `a-z`, `#`, `/` or `@`, so `pip install pkg[extra]` prints as `pip install pkg`. An iteration marker written as a pair is worse than a lost word: the opener prints, the closer raises `MarkupError`, and the stream dies halfway through. The scanner resolves which `print` is actually Rich's -- import alias, `Console` binding, `get_console()`, a rebound name -- instead of grepping for `print(`, then asks a second question before reporting: did the author mean markup? Three pieces of evidence demote a consumed tag to styling (the literal closes its own run, the same file pairs that name elsewhere, or the tag opens what it styles), and every widening of that rule came from a false positive in a real repo -- apache/airflow's conftest and litestar's CLI -- and shipped with a counted before/after over 36 trees and 47,798 files: 0.2.1 to 0.2.2 moved 187 findings down to 181 with 35 of 36 trees byte-identical, so `  [c] Continue anyway` and `see [bold] for bold text` are still reported while `[bold red] Invalid argument passed` is not. What it finds is reproducible from committed artifacts: 25 lost placeholders plus one live `MarkupError` in lastmile-ai/mcp-agent, 21 install hints in PraisonAI's legacy CLI (the defect #7185 fixes), and silence across airflow, litellm, localstack, prefect, pdm, poetry, hatch and gradio -- which is what lets the thing sit in CI without its next report being ignored. `--blind` answers the other half of the problem: whether the test guarding an escaped bracket is rule-shaped, or only covers the literals written the day it was authored. |
+
 ## Merged into company-backed projects
 
 Repositories run by a company or product organisation, each with 10,000+ stars, that have merged my pull requests upstream.
@@ -72,7 +78,7 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 | [neuml/txtai](https://github.com/neuml/txtai) | 13.8K | 2 | [#1325](https://github.com/neuml/txtai/pull/1325) · [#1323](https://github.com/neuml/txtai/pull/1323) |
 | [TencentCloud/Octop](https://github.com/TencentCloud/Octop) | 13.2K | 1 | [#1150](https://github.com/TencentCloud/Octop/pull/1150) |
 
-**Also merged, kept off the featured tables:** 46 pull requests across 11 projects &mdash; `HKUDS/nanobot`, `zhayujie/CowAgent`, `AstrBotDevs/AstrBot`, `HKUDS/LightRAG`, `andrewyng/openworker`, `StarTrail-org/LEANN`, `mrexodia/ida-pro-mcp`, `MervinPraison/PraisonAI`, `QwenLM/Qwen-MM-Plugins`, `microsoft/agent-framework`, `iot-hackathon-2026-teamESGenius/iot_hackathon_2026_mannings`. Company-backed work above 10,000 stars is what this page features; this line exists so the totals still add up.
+**Also merged, kept off the featured tables:** 47 pull requests across 11 projects &mdash; `HKUDS/nanobot`, `zhayujie/CowAgent`, `AstrBotDevs/AstrBot`, `HKUDS/LightRAG`, `andrewyng/openworker`, `StarTrail-org/LEANN`, `mrexodia/ida-pro-mcp`, `MervinPraison/PraisonAI`, `QwenLM/Qwen-MM-Plugins`, `microsoft/agent-framework`, `iot-hackathon-2026-teamESGenius/iot_hackathon_2026_mannings`. Company-backed work above 10,000 stars is what this page features; this line exists so the totals still add up.
 
 
 <details>
@@ -83,7 +89,7 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 2026-09  ######################################## 53
 2026-10  ###########################              36
 2026-11  ###                                      4
-2026-12  ##                                       3
+2026-12  ###                                      4
 ```
 
 </details>
@@ -93,6 +99,7 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 
 | Merged | Project | Pull request |
 | --- | --- | --- |
+| 2026-12-08 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7197](https://github.com/MervinPraison/PraisonAI/pull/7197) test(approval): cover the diff branch of the console approval dialog |
 | 2026-12-08 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7187](https://github.com/MervinPraison/PraisonAI/pull/7187) fix(agents): show approval dialog text exactly as the tool supplied it |
 | 2026-12-08 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7196](https://github.com/MervinPraison/PraisonAI/pull/7196) fix(cli): keep the extra name in wrapper-CLI install hints |
 | 2026-12-08 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7185](https://github.com/MervinPraison/PraisonAI/pull/7185) fix(cli): keep literal brackets Rich's print was eating |
@@ -195,7 +202,7 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 
 ## In review right now
 
-34 open pull requests of mine are waiting on a maintainer (3 more held back as draft). Only company-backed projects above 10,000 stars are listed here; the rest are counted in the line below.
+33 open pull requests of mine are waiting on a maintainer (3 more held back as draft). Only company-backed projects above 10,000 stars are listed here; the rest are counted in the line below.
 
 | Project | Stars | Open | Pull requests |
 | --- | ---: | ---: | --- |
@@ -209,9 +216,9 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 | [modelscope/ms-swift](https://github.com/modelscope/ms-swift) | 16.3K | 3 | [#10251](https://github.com/modelscope/ms-swift/pull/10251) · [#10264](https://github.com/modelscope/ms-swift/pull/10264) · [#10266](https://github.com/modelscope/ms-swift/pull/10266) |
 | [livekit/agents](https://github.com/livekit/agents) | 15.5K | 5 | [#7619](https://github.com/livekit/agents/pull/7619) · [#9067](https://github.com/livekit/agents/pull/9067) · [#9069](https://github.com/livekit/agents/pull/9069) · [#9070](https://github.com/livekit/agents/pull/9070) · [#9071](https://github.com/livekit/agents/pull/9071) |
 
-**Also open, kept off the featured tables:** 7 pull requests across 4 projects &mdash; `HKUDS/nanobot`, `AstrBotDevs/AstrBot`, `mrexodia/ida-pro-mcp`, `MervinPraison/PraisonAI`. Company-backed work above 10,000 stars is what this page features; this line exists so the totals still add up.
+**Also open, kept off the featured tables:** 6 pull requests across 3 projects &mdash; `HKUDS/nanobot`, `AstrBotDevs/AstrBot`, `mrexodia/ida-pro-mcp`. Company-backed work above 10,000 stars is what this page features; this line exists so the totals still add up.
 
 
 ---
 
-<sub>Rendered by [`scripts/build_readme.py`](scripts/build_readme.py) from the GitHub API &mdash; the lab table reads each repository's live description, the PR tables read the search API &mdash; and refreshed by [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml) &middot; record last changed 2026-12-08 18:15 UTC.</sub>
+<sub>Rendered by [`scripts/build_readme.py`](scripts/build_readme.py) from the GitHub API &mdash; the lab table reads each repository's live description, the PR tables read the search API &mdash; and refreshed by [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml) &middot; record last changed 2026-12-08 21:21 UTC.</sub>
