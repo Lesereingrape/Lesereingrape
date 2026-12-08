@@ -94,7 +94,7 @@
         },
         {
           "repo": "retry-audit",
-          "hook": "A dependency-free AST checker for the failure mode behind three livekit/agents pull requests: a retry loop treats a response body it cannot parse as a request that never reached the server, so it re-POSTs a session the backend already accepted. Ground truth is livekit/agents at upstream/main - 13 findings in the 8 plugin files those three PRs touch, and each fix branch lowers only the share it actually fixes."
+          "hook": "A dependency-free AST checker for the failure mode behind three livekit/agents pull requests and apache/airflow #78434: a retry treats a response body it cannot parse as a request that never reached the server, so it re-POSTs a resource the backend already accepted. It reads both spellings of that mistake - the hand-rolled loop, and the tenacity or backoff decorator that re-runs the whole function. Ground truth is livekit/agents at upstream/main: 13 findings in the 8 plugin files those PRs touch, each fix branch lowering only its own share, and a measured 5 POSTs to 1 on airflow's released Dataprep hook. 18 further trees came back clean, and the sweep says why - airflow has 97 retry-decorated functions and reports 8."
         }
       ]
     }
