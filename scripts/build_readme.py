@@ -323,7 +323,8 @@ def render(
     add(
         "**Focus** &middot; AI agent runtimes and their memory subsystems "
         "&middot; multi-agent orchestration &middot; MCP and tool plumbing "
-        "&middot; multimodal agents &middot; Python"
+        "&middot; multimodal agents &middot; inference runtimes and GPU kernel "
+        "lowering &middot; Python"
     )
     add("")
     add(

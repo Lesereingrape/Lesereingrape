@@ -1,5 +1,5 @@
 {
-  "intro": "These {n} labs were each built from scratch and run on a laptop CPU. Every one is deterministic, offline and CI-tested, and every figure its README reports is re-derived by a test - from a committed artifact, or by re-running the CLI and byte-comparing the transcript - so no headline number in any of them is hand-typed; the measurement labs run several seeds and print the spread instead of a best run. The descriptions below are pulled live from each repository, so this table cannot rot either.",
+  "intro": "These {n} labs were each built from scratch and, except where the hardware is the subject, run on a laptop CPU. Every one is deterministic, offline and CI-tested, and every figure its README reports is re-derived by a test - from a committed artifact, or by re-running the CLI and byte-comparing the transcript - so no headline number in any of them is hand-typed; the measurement labs run several seeds and print the spread instead of a best run. The GPU track is the one exception on a single axis: it cannot run without the accelerator, so every result there ships with the device, driver and toolchain that produced it. The descriptions below are pulled live from each repository, so this table cannot rot either.",
   "tracks": [
     {
       "name": "Post-training and alignment",
@@ -82,6 +82,19 @@
         {
           "repo": "system-one-lab",
           "hook": "Three judges over the same findings, separated only by what they can read: the control that is handed the evidence in its prompt still changes its answer when only the wording moves, and one global temperature turn makes the pooled error smaller by making the honest slice worse."
+        }
+      ]
+    },
+    {
+      "name": "Inference runtimes: kernel lowering and the retry loop above it",
+      "repos": [
+        {
+          "repo": "triton-volta-repro",
+          "hook": "Four attention building blocks, each in its own process, because the failure is an LLVM abort rather than an exception: a lone fp16 tl.dot lowers on sm_70, but reducing over its result and chaining into P@V - the two steps online softmax is made of - both abort inside LLVM. The same layout error is what kills a running vLLM engine mid-service on a V100, four requests after it reports startup complete."
+        },
+        {
+          "repo": "retry-audit",
+          "hook": "A dependency-free AST checker for the failure mode behind three livekit/agents pull requests: a retry loop treats a response body it cannot parse as a request that never reached the server, so it re-POSTs a session the backend already accepted. Ground truth is livekit/agents at upstream/main - 13 findings in the 8 plugin files those three PRs touch, and each fix branch lowers only the share it actually fixes."
         }
       ]
     }
