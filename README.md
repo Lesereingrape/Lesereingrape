@@ -4,7 +4,7 @@
 
 **Focus** &middot; AI agent runtimes and their memory subsystems &middot; multi-agent orchestration &middot; MCP and tool plumbing &middot; multimodal agents &middot; inference runtimes and GPU kernel lowering &middot; Python
 
-<p align="left"> ![OWN LABS 18](https://img.shields.io/badge/OWN__LABS-18-bc8cff?style=flat-square&labelColor=1b1f24&color=bc8cff&logo=flask&logoColor=white) ![MERGED PRs 94](https://img.shields.io/badge/MERGED__PRs-94-4c8bf5?style=flat-square&labelColor=1b1f24&color=4c8bf5&logo=github&logoColor=white) ![COMPANY PROJECTS 12](https://img.shields.io/badge/COMPANY__PROJECTS-12-3fb950?style=flat-square&labelColor=1b1f24&color=3fb950&logo=building&logoColor=white) ![UPSTREAM STARS 731.5K](https://img.shields.io/badge/UPSTREAM__STARS-731.5K-e3b341?style=flat-square&labelColor=1b1f24&color=e3b341&logo=star&logoColor=white)</p>
+<p align="left"> ![OWN LABS 18](https://img.shields.io/badge/OWN__LABS-18-bc8cff?style=flat-square&labelColor=1b1f24&color=bc8cff&logo=flask&logoColor=white) ![MERGED PRs 94](https://img.shields.io/badge/MERGED__PRs-94-4c8bf5?style=flat-square&labelColor=1b1f24&color=4c8bf5&logo=github&logoColor=white) ![COMPANY PROJECTS 12](https://img.shields.io/badge/COMPANY__PROJECTS-12-3fb950?style=flat-square&labelColor=1b1f24&color=3fb950&logo=building&logoColor=white) ![UPSTREAM STARS 731.6K](https://img.shields.io/badge/UPSTREAM__STARS-731.6K-e3b341?style=flat-square&labelColor=1b1f24&color=e3b341&logo=star&logoColor=white)</p>
 
 ## Labs I built
 
@@ -51,7 +51,7 @@ These 18 labs were each built from scratch and, except where the hardware is the
 | Repository | What it demonstrates |
 | --- | --- |
 | [triton-volta-repro](https://github.com/Lesereingrape/triton-volta-repro)<br><sub>A per-process probe of what Triton can lower on Volta: a lone fp16 tl.dot compiles, but the two steps online softmax needs - reducing over its result, and chaining into P@V - abort inside LLVM. Measured on a V100-32GB, with the vLLM mid-service abort it explains.</sub> | Four attention building blocks, each in its own process, because the failure is an LLVM abort rather than an exception: a lone fp16 tl.dot lowers on sm_70, but reducing over its result and chaining into P@V - the two steps online softmax is made of - both abort inside LLVM. The same layout error is what kills a running vLLM engine mid-service on a V100, four requests after it reports startup complete. |
-| [retry-audit](https://github.com/Lesereingrape/retry-audit)<br><sub>Find retry loops that re-send a request the server already accepted</sub> | A dependency-free AST checker for the failure mode behind three livekit/agents pull requests: a retry loop treats a response body it cannot parse as a request that never reached the server, so it re-POSTs a session the backend already accepted. Ground truth is livekit/agents at upstream/main - 13 findings in the 8 plugin files those three PRs touch, and each fix branch lowers only the share it actually fixes. |
+| [retry-audit](https://github.com/Lesereingrape/retry-audit)<br><sub>Find retry loops that re-send a request the server already accepted</sub> | A dependency-free AST checker for the failure mode behind three livekit/agents pull requests and apache/airflow #78434: a retry treats a response body it cannot parse as a request that never reached the server, so it re-POSTs a resource the backend already accepted. It reads both spellings of that mistake - the hand-rolled loop, and the tenacity or backoff decorator that re-runs the whole function. Ground truth is livekit/agents at upstream/main: 13 findings in the 8 plugin files those PRs touch, each fix branch lowering only its own share, and a measured 5 POSTs to 1 on airflow's released Dataprep hook. 18 further trees came back clean, and the sweep says why - airflow has 97 retry-decorated functions and reports 8. |
 
 ## Merged into company-backed projects
 
@@ -209,4 +209,4 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 
 ---
 
-<sub>Rendered by [`scripts/build_readme.py`](scripts/build_readme.py) from the GitHub API &mdash; the lab table reads each repository's live description, the PR tables read the search API &mdash; and refreshed by [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml) &middot; record last changed 2026-12-08 07:15 UTC.</sub>
+<sub>Rendered by [`scripts/build_readme.py`](scripts/build_readme.py) from the GitHub API &mdash; the lab table reads each repository's live description, the PR tables read the search API &mdash; and refreshed by [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml) &middot; record last changed 2026-12-08 07:29 UTC.</sub>
