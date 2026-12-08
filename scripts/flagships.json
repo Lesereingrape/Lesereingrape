@@ -90,7 +90,7 @@
       "repos": [
         {
           "repo": "triton-volta-repro",
-          "hook": "Four attention building blocks, each in its own process, because on Triton 3.2.0 the failure is an LLVM abort rather than an exception: a lone fp16 tl.dot lowers on sm_70, but reducing over its result and chaining into P@V - the two steps online softmax is made of - both abort inside LLVM. Bisected across nine releases on the same V100: every release from 3.4.0 compiles all four and computes them correctly, so the engine that dies four requests after reporting startup is dying on a pinned version, not on Volta."
+          "hook": "The failure is an LLVM abort rather than an exception, so each variant runs in its own process - one interpreter would report the first death and silently lose the other three. torch was held at 2.6.0 while only Triton changed, which is what turned an accurate bug report into a closed one: the dependency chain is vllm 0.8.5 -> torch 2.6.0 -> triton 3.2.0, so a V100 owner has a version floor here rather than a workaround, and nothing was filed upstream, because no Triton release since 3.4.0 reproduces it."
         },
         {
           "repo": "retry-audit",
