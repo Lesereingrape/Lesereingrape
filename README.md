@@ -4,7 +4,7 @@
 
 **Focus** &middot; AI agent runtimes and their memory subsystems &middot; multi-agent orchestration &middot; MCP and tool plumbing &middot; multimodal agents &middot; inference runtimes and GPU kernel lowering &middot; Python
 
-<p align="left"> ![OWN LABS 19](https://img.shields.io/badge/OWN__LABS-19-bc8cff?style=flat-square&labelColor=1b1f24&color=bc8cff&logo=flask&logoColor=white) ![MERGED PRs 100](https://img.shields.io/badge/MERGED__PRs-100-4c8bf5?style=flat-square&labelColor=1b1f24&color=4c8bf5&logo=github&logoColor=white) ![COMPANY PROJECTS 12](https://img.shields.io/badge/COMPANY__PROJECTS-12-3fb950?style=flat-square&labelColor=1b1f24&color=3fb950&logo=building&logoColor=white) ![UPSTREAM STARS 732.7K](https://img.shields.io/badge/UPSTREAM__STARS-732.7K-e3b341?style=flat-square&labelColor=1b1f24&color=e3b341&logo=star&logoColor=white)</p>
+<p align="left"> ![OWN LABS 19](https://img.shields.io/badge/OWN__LABS-19-bc8cff?style=flat-square&labelColor=1b1f24&color=bc8cff&logo=flask&logoColor=white) ![MERGED PRs 101](https://img.shields.io/badge/MERGED__PRs-101-4c8bf5?style=flat-square&labelColor=1b1f24&color=4c8bf5&logo=github&logoColor=white) ![COMPANY PROJECTS 13](https://img.shields.io/badge/COMPANY__PROJECTS-13-3fb950?style=flat-square&labelColor=1b1f24&color=3fb950&logo=building&logoColor=white) ![UPSTREAM STARS 781.0K](https://img.shields.io/badge/UPSTREAM__STARS-781.0K-e3b341?style=flat-square&labelColor=1b1f24&color=e3b341&logo=star&logoColor=white)</p>
 
 ## Labs I built
 
@@ -68,6 +68,7 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 | [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | 157.2K | 1 | [#15227](https://github.com/langflow-ai/langflow/pull/15227) |
 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 86.3K | 22 | [#5555](https://github.com/bytedance/deer-flow/pull/5555) · [#5593](https://github.com/bytedance/deer-flow/pull/5593) · [#5609](https://github.com/bytedance/deer-flow/pull/5609) · [#5586](https://github.com/bytedance/deer-flow/pull/5586) · [#5588](https://github.com/bytedance/deer-flow/pull/5588) · [#5801](https://github.com/bytedance/deer-flow/pull/5801) · [#5821](https://github.com/bytedance/deer-flow/pull/5821) · [#5607](https://github.com/bytedance/deer-flow/pull/5607) · [#5852](https://github.com/bytedance/deer-flow/pull/5852) · [#5864](https://github.com/bytedance/deer-flow/pull/5864) · [#5883](https://github.com/bytedance/deer-flow/pull/5883) · [#5850](https://github.com/bytedance/deer-flow/pull/5850) · [#5960](https://github.com/bytedance/deer-flow/pull/5960) · [#6067](https://github.com/bytedance/deer-flow/pull/6067) · [#6174](https://github.com/bytedance/deer-flow/pull/6174) · [#6175](https://github.com/bytedance/deer-flow/pull/6175) · [#6252](https://github.com/bytedance/deer-flow/pull/6252) · [#6253](https://github.com/bytedance/deer-flow/pull/6253) · [#6274](https://github.com/bytedance/deer-flow/pull/6274) · [#6338](https://github.com/bytedance/deer-flow/pull/6338) · [#6737](https://github.com/bytedance/deer-flow/pull/6737) · [#6776](https://github.com/bytedance/deer-flow/pull/6776) |
 | [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | 60.9K | 1 | [#2725](https://github.com/MemPalace/mempalace/pull/2725) |
+| [apache/airflow](https://github.com/apache/airflow) | 47.9K | 1 | [#78434](https://github.com/apache/airflow/pull/78434) |
 | [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) | 37.4K | 4 | [#2754](https://github.com/agentscope-ai/agentscope/pull/2754) · [#2808](https://github.com/agentscope-ai/agentscope/pull/2808) · [#2805](https://github.com/agentscope-ai/agentscope/pull/2805) · [#2741](https://github.com/agentscope-ai/agentscope/pull/2741) |
 | [locustio/locust](https://github.com/locustio/locust) | 28.3K | 7 | [#3528](https://github.com/locustio/locust/pull/3528) · [#3534](https://github.com/locustio/locust/pull/3534) · [#3536](https://github.com/locustio/locust/pull/3536) · [#3538](https://github.com/locustio/locust/pull/3538) · [#3530](https://github.com/locustio/locust/pull/3530) · [#3555](https://github.com/locustio/locust/pull/3555) · [#3557](https://github.com/locustio/locust/pull/3557) |
 | [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | 27.2K | 3 | [#12810](https://github.com/deepset-ai/haystack/pull/12810) · [#12905](https://github.com/deepset-ai/haystack/pull/12905) · [#12907](https://github.com/deepset-ai/haystack/pull/12907) |
@@ -89,7 +90,7 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 2026-09  ######################################## 53
 2026-10  ###########################              36
 2026-11  ###                                      4
-2026-12  #####                                    6
+2026-12  #####                                    7
 ```
 
 </details>
@@ -99,6 +100,7 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 
 | Merged | Project | Pull request |
 | --- | --- | --- |
+| 2026-12-10 | [apache/airflow](https://github.com/apache/airflow) | [#78434](https://github.com/apache/airflow/pull/78434) Stop Dataprep creating a resource again when the 200 body is invalid JSON |
 | 2026-12-09 | [strands-agents/harness-sdk](https://github.com/strands-agents/harness-sdk) | [#4591](https://github.com/strands-agents/harness-sdk/pull/4591) fix(writer): keep context_window_limit out of the chat request |
 | 2026-12-09 | [strands-agents/harness-sdk](https://github.com/strands-agents/harness-sdk) | [#6891](https://github.com/strands-agents/harness-sdk/pull/6891) fix(llamacpp): map HTTP 429 to ModelThrottledException |
 | 2026-12-08 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7197](https://github.com/MervinPraison/PraisonAI/pull/7197) test(approval): cover the diff branch of the console approval dialog |
@@ -204,17 +206,16 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 
 ## In review right now
 
-47 open pull requests of mine are waiting on a maintainer. Only company-backed projects above 10,000 stars are listed here; the rest are counted in the line below.
+49 open pull requests of mine are waiting on a maintainer. Only company-backed projects above 10,000 stars are listed here; the rest are counted in the line below.
 
 | Project | Stars | Open | Pull requests |
 | --- | ---: | ---: | --- |
 | [ansible/ansible](https://github.com/ansible/ansible) | 71.8K | 1 | [#88040](https://github.com/ansible/ansible/pull/88040) |
 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 61.7K | 2 | [#7615](https://github.com/crewAIInc/crewAI/pull/7615) · [#7617](https://github.com/crewAIInc/crewAI/pull/7617) |
 | [run-llama/llama_index](https://github.com/run-llama/llama_index) | 53.2K | 2 | [#23244](https://github.com/run-llama/llama_index/pull/23244) · [#23248](https://github.com/run-llama/llama_index/pull/23248) |
-| [apache/airflow](https://github.com/apache/airflow) | 47.9K | 1 | [#78434](https://github.com/apache/airflow/pull/78434) |
 | [agno-agi/agno](https://github.com/agno-agi/agno) | 43.4K | 7 | [#10281](https://github.com/agno-agi/agno/pull/10281) · [#10287](https://github.com/agno-agi/agno/pull/10287) · [#10297](https://github.com/agno-agi/agno/pull/10297) · [#10301](https://github.com/agno-agi/agno/pull/10301) · [#10320](https://github.com/agno-agi/agno/pull/10320) · [#10323](https://github.com/agno-agi/agno/pull/10323) · [#10325](https://github.com/agno-agi/agno/pull/10325) |
 | [python-poetry/poetry](https://github.com/python-poetry/poetry) | 34.3K | 1 | [#11327](https://github.com/python-poetry/poetry/pull/11327) |
-| [locustio/locust](https://github.com/locustio/locust) | 28.3K | 4 | [#3651](https://github.com/locustio/locust/pull/3651) · [#3652](https://github.com/locustio/locust/pull/3652) · [#3659](https://github.com/locustio/locust/pull/3659) · [#3660](https://github.com/locustio/locust/pull/3660) |
+| [locustio/locust](https://github.com/locustio/locust) | 28.3K | 7 | [#3651](https://github.com/locustio/locust/pull/3651) · [#3652](https://github.com/locustio/locust/pull/3652) · [#3659](https://github.com/locustio/locust/pull/3659) · [#3660](https://github.com/locustio/locust/pull/3660) · [#3661](https://github.com/locustio/locust/pull/3661) · [#3662](https://github.com/locustio/locust/pull/3662) · [#3663](https://github.com/locustio/locust/pull/3663) |
 | [confident-ai/deepeval](https://github.com/confident-ai/deepeval) | 20.2K | 5 | [#3377](https://github.com/confident-ai/deepeval/pull/3377) · [#3406](https://github.com/confident-ai/deepeval/pull/3406) · [#4007](https://github.com/confident-ai/deepeval/pull/4007) · [#4008](https://github.com/confident-ai/deepeval/pull/4008) · [#4032](https://github.com/confident-ai/deepeval/pull/4032) |
 | [aio-libs/aiohttp](https://github.com/aio-libs/aiohttp) | 16.6K | 2 | [#14679](https://github.com/aio-libs/aiohttp/pull/14679) · [#14681](https://github.com/aio-libs/aiohttp/pull/14681) |
 | [modelscope/ms-swift](https://github.com/modelscope/ms-swift) | 16.3K | 3 | [#10251](https://github.com/modelscope/ms-swift/pull/10251) · [#10264](https://github.com/modelscope/ms-swift/pull/10264) · [#10266](https://github.com/modelscope/ms-swift/pull/10266) |
@@ -228,4 +229,4 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 
 ---
 
-<sub>Rendered by [`scripts/build_readme.py`](scripts/build_readme.py) from the GitHub API &mdash; the lab table reads each repository's live description, the PR tables read the search API &mdash; and refreshed by [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml) &middot; record last changed 2026-12-09 20:49 UTC.</sub>
+<sub>Rendered by [`scripts/build_readme.py`](scripts/build_readme.py) from the GitHub API &mdash; the lab table reads each repository's live description, the PR tables read the search API &mdash; and refreshed by [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml) &middot; record last changed 2026-12-10 09:31 UTC.</sub>
