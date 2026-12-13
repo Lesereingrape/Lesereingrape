@@ -4,7 +4,7 @@
 
 **Focus** &middot; AI agent runtimes and their memory subsystems &middot; multi-agent orchestration &middot; MCP and tool plumbing &middot; multimodal agents &middot; inference runtimes and GPU kernel lowering &middot; Python
 
-<p align="left"> ![OWN LABS 19](https://img.shields.io/badge/OWN__LABS-19-bc8cff?style=flat-square&labelColor=1b1f24&color=bc8cff&logo=flask&logoColor=white) ![MERGED PRs 104](https://img.shields.io/badge/MERGED__PRs-104-4c8bf5?style=flat-square&labelColor=1b1f24&color=4c8bf5&logo=github&logoColor=white) ![COMPANY PROJECTS 13](https://img.shields.io/badge/COMPANY__PROJECTS-13-3fb950?style=flat-square&labelColor=1b1f24&color=3fb950&logo=building&logoColor=white) ![UPSTREAM STARS 792.7K](https://img.shields.io/badge/UPSTREAM__STARS-792.7K-e3b341?style=flat-square&labelColor=1b1f24&color=e3b341&logo=star&logoColor=white)</p>
+<p align="left"> ![OWN LABS 19](https://img.shields.io/badge/OWN__LABS-19-bc8cff?style=flat-square&labelColor=1b1f24&color=bc8cff&logo=flask&logoColor=white) ![MERGED PRs 104](https://img.shields.io/badge/MERGED__PRs-104-4c8bf5?style=flat-square&labelColor=1b1f24&color=4c8bf5&logo=github&logoColor=white) ![COMPANY PROJECTS 13](https://img.shields.io/badge/COMPANY__PROJECTS-13-3fb950?style=flat-square&labelColor=1b1f24&color=3fb950&logo=building&logoColor=white) ![UPSTREAM STARS 793.0K](https://img.shields.io/badge/UPSTREAM__STARS-793.0K-e3b341?style=flat-square&labelColor=1b1f24&color=e3b341&logo=star&logoColor=white)</p>
 
 ## Labs I built
 
@@ -77,7 +77,7 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 | [modelscope/ms-swift](https://github.com/modelscope/ms-swift) | 16.3K | 5 | [#10245](https://github.com/modelscope/ms-swift/pull/10245) · [#10248](https://github.com/modelscope/ms-swift/pull/10248) · [#10247](https://github.com/modelscope/ms-swift/pull/10247) · [#10250](https://github.com/modelscope/ms-swift/pull/10250) · [#10246](https://github.com/modelscope/ms-swift/pull/10246) |
 | [livekit/agents](https://github.com/livekit/agents) | 15.6K | 2 | [#7468](https://github.com/livekit/agents/pull/7468) · [#7470](https://github.com/livekit/agents/pull/7470) |
 | [neuml/txtai](https://github.com/neuml/txtai) | 13.8K | 2 | [#1325](https://github.com/neuml/txtai/pull/1325) · [#1323](https://github.com/neuml/txtai/pull/1323) |
-| [TencentCloud/Octop](https://github.com/TencentCloud/Octop) | 13.4K | 1 | [#1150](https://github.com/TencentCloud/Octop/pull/1150) |
+| [TencentCloud/Octop](https://github.com/TencentCloud/Octop) | 13.5K | 1 | [#1150](https://github.com/TencentCloud/Octop/pull/1150) |
 
 **Also merged, kept off the featured tables:** 52 pull requests across 12 projects &mdash; `HKUDS/nanobot`, `AstrBotDevs/AstrBot`, `zhayujie/CowAgent`, `HKUDS/LightRAG`, `andrewyng/openworker`, `StarTrail-org/LEANN`, `mrexodia/ida-pro-mcp`, `MervinPraison/PraisonAI`, `strands-agents/harness-sdk`, `QwenLM/Qwen-MM-Plugins`, `microsoft/agent-framework`, `iot-hackathon-2026-teamESGenius/iot_hackathon_2026_mannings`. Company-backed work above 10,000 stars is what this page features; this line exists so the totals still add up.
 
@@ -209,13 +209,13 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 
 ## In review right now
 
-54 open pull requests of mine are waiting on a maintainer. Only company-backed projects above 10,000 stars are listed here; the rest are counted in the line below.
+60 open pull requests of mine are waiting on a maintainer. Only company-backed projects above 10,000 stars are listed here; the rest are counted in the line below.
 
 | Project | Stars | Open | Pull requests |
 | --- | ---: | ---: | --- |
 | [ansible/ansible](https://github.com/ansible/ansible) | 71.7K | 1 | [#88040](https://github.com/ansible/ansible/pull/88040) |
 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 61.8K | 2 | [#7615](https://github.com/crewAIInc/crewAI/pull/7615) · [#7617](https://github.com/crewAIInc/crewAI/pull/7617) |
-| [run-llama/llama_index](https://github.com/run-llama/llama_index) | 53.2K | 2 | [#23244](https://github.com/run-llama/llama_index/pull/23244) · [#23248](https://github.com/run-llama/llama_index/pull/23248) |
+| [run-llama/llama_index](https://github.com/run-llama/llama_index) | 53.3K | 2 | [#23244](https://github.com/run-llama/llama_index/pull/23244) · [#23248](https://github.com/run-llama/llama_index/pull/23248) |
 | [agno-agi/agno](https://github.com/agno-agi/agno) | 43.5K | 7 | [#10281](https://github.com/agno-agi/agno/pull/10281) · [#10287](https://github.com/agno-agi/agno/pull/10287) · [#10297](https://github.com/agno-agi/agno/pull/10297) · [#10301](https://github.com/agno-agi/agno/pull/10301) · [#10320](https://github.com/agno-agi/agno/pull/10320) · [#10323](https://github.com/agno-agi/agno/pull/10323) · [#10325](https://github.com/agno-agi/agno/pull/10325) |
 | [python-poetry/poetry](https://github.com/python-poetry/poetry) | 34.3K | 1 | [#11327](https://github.com/python-poetry/poetry/pull/11327) |
 | [locustio/locust](https://github.com/locustio/locust) | 28.3K | 7 | [#3651](https://github.com/locustio/locust/pull/3651) · [#3652](https://github.com/locustio/locust/pull/3652) · [#3659](https://github.com/locustio/locust/pull/3659) · [#3660](https://github.com/locustio/locust/pull/3660) · [#3661](https://github.com/locustio/locust/pull/3661) · [#3662](https://github.com/locustio/locust/pull/3662) · [#3663](https://github.com/locustio/locust/pull/3663) |
@@ -224,14 +224,15 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 | [modelscope/ms-swift](https://github.com/modelscope/ms-swift) | 16.3K | 3 | [#10251](https://github.com/modelscope/ms-swift/pull/10251) · [#10264](https://github.com/modelscope/ms-swift/pull/10264) · [#10266](https://github.com/modelscope/ms-swift/pull/10266) |
 | [encode/httpx](https://github.com/encode/httpx) | 16.1K | 2 | [#3914](https://github.com/encode/httpx/pull/3914) · [#3916](https://github.com/encode/httpx/pull/3916) |
 | [livekit/agents](https://github.com/livekit/agents) | 15.6K | 5 | [#7619](https://github.com/livekit/agents/pull/7619) · [#9067](https://github.com/livekit/agents/pull/9067) · [#9069](https://github.com/livekit/agents/pull/9069) · [#9070](https://github.com/livekit/agents/pull/9070) · [#9071](https://github.com/livekit/agents/pull/9071) |
+| [oauth2-proxy/oauth2-proxy](https://github.com/oauth2-proxy/oauth2-proxy) | 15.5K | 1 | [#3636](https://github.com/oauth2-proxy/oauth2-proxy/pull/3636) |
 | [thanos-io/thanos](https://github.com/thanos-io/thanos) | 14.3K | 1 | [#9198](https://github.com/thanos-io/thanos/pull/9198) |
 | [redis/redis-py](https://github.com/redis/redis-py) | 13.7K | 1 | [#4750](https://github.com/redis/redis-py/pull/4750) |
-| [TencentCloud/Octop](https://github.com/TencentCloud/Octop) | 13.4K | 2 | [#1147](https://github.com/TencentCloud/Octop/pull/1147) · [#3456](https://github.com/TencentCloud/Octop/pull/3456) |
-| [siderolabs/talos](https://github.com/siderolabs/talos) | 11.7K | 1 | [#15255](https://github.com/siderolabs/talos/pull/15255) |
+| [TencentCloud/Octop](https://github.com/TencentCloud/Octop) | 13.5K | 3 | [#1147](https://github.com/TencentCloud/Octop/pull/1147) · [#3456](https://github.com/TencentCloud/Octop/pull/3456) · [#3487](https://github.com/TencentCloud/Octop/pull/3487) |
+| [siderolabs/talos](https://github.com/siderolabs/talos) | 11.7K | 2 | [#15255](https://github.com/siderolabs/talos/pull/15255) · [#15271](https://github.com/siderolabs/talos/pull/15271) |
 
-**Also open, kept off the featured tables:** 12 pull requests across 7 projects &mdash; `HKUDS/nanobot`, `AstrBotDevs/AstrBot`, `mrexodia/ida-pro-mcp`, `kyverno/kyverno`, `fluent/fluent-bit`, `prometheus/client_python`, `prometheus/client_js`. Company-backed work above 10,000 stars is what this page features; this line exists so the totals still add up.
+**Also open, kept off the featured tables:** 15 pull requests across 9 projects &mdash; `HKUDS/nanobot`, `AstrBotDevs/AstrBot`, `mrexodia/ida-pro-mcp`, `kyverno/kyverno`, `fluent/fluent-bit`, `opencost/opencost`, `prometheus/client_python`, `prometheus/client_js`, `prometheus/common`. Company-backed work above 10,000 stars is what this page features; this line exists so the totals still add up.
 
 
 ---
 
-<sub>Rendered by [`scripts/build_readme.py`](scripts/build_readme.py) from the GitHub API &mdash; the lab table reads each repository's live description, the PR tables read the search API &mdash; and refreshed by [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml) &middot; record last changed 2026-12-13 05:56 UTC.</sub>
+<sub>Rendered by [`scripts/build_readme.py`](scripts/build_readme.py) from the GitHub API &mdash; the lab table reads each repository's live description, the PR tables read the search API &mdash; and refreshed by [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml) &middot; record last changed 2026-12-13 21:26 UTC.</sub>
