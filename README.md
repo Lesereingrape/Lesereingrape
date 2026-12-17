@@ -4,7 +4,7 @@
 
 **Focus** &middot; AI agent runtimes and their memory subsystems &middot; multi-agent orchestration &middot; MCP and tool plumbing &middot; multimodal agents &middot; inference runtimes and GPU kernel lowering &middot; Python
 
-<p align="left"> ![OWN LABS 19](https://img.shields.io/badge/OWN__LABS-19-bc8cff?style=flat-square&labelColor=1b1f24&color=bc8cff&logo=flask&logoColor=white) ![MERGED PRs 107](https://img.shields.io/badge/MERGED__PRs-107-4c8bf5?style=flat-square&labelColor=1b1f24&color=4c8bf5&logo=github&logoColor=white) ![COMPANY PROJECTS 14](https://img.shields.io/badge/COMPANY__PROJECTS-14-3fb950?style=flat-square&labelColor=1b1f24&color=3fb950&logo=building&logoColor=white) ![UPSTREAM STARS 806.2K](https://img.shields.io/badge/UPSTREAM__STARS-806.2K-e3b341?style=flat-square&labelColor=1b1f24&color=e3b341&logo=star&logoColor=white)</p>
+<p align="left"> ![OWN LABS 19](https://img.shields.io/badge/OWN__LABS-19-bc8cff?style=flat-square&labelColor=1b1f24&color=bc8cff&logo=flask&logoColor=white) ![MERGED PRs 108](https://img.shields.io/badge/MERGED__PRs-108-4c8bf5?style=flat-square&labelColor=1b1f24&color=4c8bf5&logo=github&logoColor=white) ![COMPANY PROJECTS 14](https://img.shields.io/badge/COMPANY__PROJECTS-14-3fb950?style=flat-square&labelColor=1b1f24&color=3fb950&logo=building&logoColor=white) ![UPSTREAM STARS 806.2K](https://img.shields.io/badge/UPSTREAM__STARS-806.2K-e3b341?style=flat-square&labelColor=1b1f24&color=e3b341&logo=star&logoColor=white)</p>
 
 ## Labs I built
 
@@ -76,11 +76,11 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 | [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent) | 17.1K | 1 | [#3722](https://github.com/The-PR-Agent/pr-agent/pull/3722) |
 | [modelscope/ms-swift](https://github.com/modelscope/ms-swift) | 16.3K | 5 | [#10245](https://github.com/modelscope/ms-swift/pull/10245) · [#10248](https://github.com/modelscope/ms-swift/pull/10248) · [#10247](https://github.com/modelscope/ms-swift/pull/10247) · [#10250](https://github.com/modelscope/ms-swift/pull/10250) · [#10246](https://github.com/modelscope/ms-swift/pull/10246) |
 | [livekit/agents](https://github.com/livekit/agents) | 15.6K | 2 | [#7468](https://github.com/livekit/agents/pull/7468) · [#7470](https://github.com/livekit/agents/pull/7470) |
-| [neuml/txtai](https://github.com/neuml/txtai) | 13.8K | 2 | [#1325](https://github.com/neuml/txtai/pull/1325) · [#1323](https://github.com/neuml/txtai/pull/1323) |
+| [neuml/txtai](https://github.com/neuml/txtai) | 13.9K | 2 | [#1325](https://github.com/neuml/txtai/pull/1325) · [#1323](https://github.com/neuml/txtai/pull/1323) |
 | [TencentCloud/Octop](https://github.com/TencentCloud/Octop) | 13.6K | 1 | [#1150](https://github.com/TencentCloud/Octop/pull/1150) |
 | [siderolabs/talos](https://github.com/siderolabs/talos) | 11.7K | 2 | [#15255](https://github.com/siderolabs/talos/pull/15255) · [#15271](https://github.com/siderolabs/talos/pull/15271) |
 
-**Also merged, kept off the featured tables:** 53 pull requests across 13 projects &mdash; `HKUDS/nanobot`, `AstrBotDevs/AstrBot`, `zhayujie/CowAgent`, `HKUDS/LightRAG`, `andrewyng/openworker`, `StarTrail-org/LEANN`, `mrexodia/ida-pro-mcp`, `MervinPraison/PraisonAI`, `strands-agents/harness-sdk`, `prometheus/client_python`, `QwenLM/Qwen-MM-Plugins`, `microsoft/agent-framework`, `iot-hackathon-2026-teamESGenius/iot_hackathon_2026_mannings`. Company-backed work above 10,000 stars is what this page features; this line exists so the totals still add up.
+**Also merged, kept off the featured tables:** 54 pull requests across 14 projects &mdash; `HKUDS/nanobot`, `AstrBotDevs/AstrBot`, `zhayujie/CowAgent`, `HKUDS/LightRAG`, `andrewyng/openworker`, `StarTrail-org/LEANN`, `mrexodia/ida-pro-mcp`, `MervinPraison/PraisonAI`, `strands-agents/harness-sdk`, `prometheus/client_python`, `QwenLM/Qwen-MM-Plugins`, `envoyproxy/gateway`, `microsoft/agent-framework`, `iot-hackathon-2026-teamESGenius/iot_hackathon_2026_mannings`. Company-backed work above 10,000 stars is what this page features; this line exists so the totals still add up.
 
 
 <details>
@@ -91,7 +91,7 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 2026-09  ######################################## 53
 2026-10  ###########################              36
 2026-11  ###                                      4
-2026-12  ##########                               13
+2026-12  ###########                              14
 ```
 
 </details>
@@ -101,6 +101,7 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 
 | Merged | Project | Pull request |
 | --- | --- | --- |
+| 2026-12-16 | [envoyproxy/gateway](https://github.com/envoyproxy/gateway) | [#10986](https://github.com/envoyproxy/gateway/pull/10986) docs: clarify SecurityPolicy path authorization evaluation order |
 | 2026-12-15 | [prometheus/client_python](https://github.com/prometheus/client_python) | [#1275](https://github.com/prometheus/client_python/pull/1275) Raise ValueError from reset() and info() on an unobservable metric |
 | 2026-12-14 | [siderolabs/talos](https://github.com/siderolabs/talos) | [#15271](https://github.com/siderolabs/talos/pull/15271) fix: filter KubeSpan endpoints by SideroLink interface addresses |
 | 2026-12-14 | [siderolabs/talos](https://github.com/siderolabs/talos) | [#15255](https://github.com/siderolabs/talos/pull/15255) fix: identify SideroLink addresses by interface, not by ULA purpose byte |
@@ -234,9 +235,9 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 | [redis/redis-py](https://github.com/redis/redis-py) | 13.7K | 1 | [#4750](https://github.com/redis/redis-py/pull/4750) |
 | [TencentCloud/Octop](https://github.com/TencentCloud/Octop) | 13.6K | 3 | [#1147](https://github.com/TencentCloud/Octop/pull/1147) · [#3456](https://github.com/TencentCloud/Octop/pull/3456) · [#3487](https://github.com/TencentCloud/Octop/pull/3487) |
 
-**Also open, kept off the featured tables:** 16 pull requests across 10 projects &mdash; `HKUDS/nanobot`, `AstrBotDevs/AstrBot`, `mrexodia/ida-pro-mcp`, `kyverno/kyverno`, `fluent/fluent-bit`, `opencost/opencost`, `argoproj/argo-rollouts`, `prometheus/client_js`, `envoyproxy/gateway`, `prometheus/common`. Company-backed work above 10,000 stars is what this page features; this line exists so the totals still add up.
+**Also open, kept off the featured tables:** 16 pull requests across 9 projects &mdash; `HKUDS/nanobot`, `AstrBotDevs/AstrBot`, `mrexodia/ida-pro-mcp`, `kyverno/kyverno`, `fluent/fluent-bit`, `opencost/opencost`, `argoproj/argo-rollouts`, `prometheus/client_js`, `prometheus/common`. Company-backed work above 10,000 stars is what this page features; this line exists so the totals still add up.
 
 
 ---
 
-<sub>Rendered by [`scripts/build_readme.py`](scripts/build_readme.py) from the GitHub API &mdash; the lab table reads each repository's live description, the PR tables read the search API &mdash; and refreshed by [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml) &middot; record last changed 2026-12-16 17:09 UTC.</sub>
+<sub>Rendered by [`scripts/build_readme.py`](scripts/build_readme.py) from the GitHub API &mdash; the lab table reads each repository's live description, the PR tables read the search API &mdash; and refreshed by [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml) &middot; record last changed 2026-12-17 00:00 UTC.</sub>
