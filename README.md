@@ -75,7 +75,7 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 | [modelscope/FunASR](https://github.com/modelscope/FunASR) | 21.3K | 2 | [#3758](https://github.com/modelscope/FunASR/pull/3758) · [#3760](https://github.com/modelscope/FunASR/pull/3760) |
 | [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent) | 17.1K | 1 | [#3722](https://github.com/The-PR-Agent/pr-agent/pull/3722) |
 | [modelscope/ms-swift](https://github.com/modelscope/ms-swift) | 16.3K | 5 | [#10245](https://github.com/modelscope/ms-swift/pull/10245) · [#10248](https://github.com/modelscope/ms-swift/pull/10248) · [#10247](https://github.com/modelscope/ms-swift/pull/10247) · [#10250](https://github.com/modelscope/ms-swift/pull/10250) · [#10246](https://github.com/modelscope/ms-swift/pull/10246) |
-| [livekit/agents](https://github.com/livekit/agents) | 15.6K | 2 | [#7468](https://github.com/livekit/agents/pull/7468) · [#7470](https://github.com/livekit/agents/pull/7470) |
+| [livekit/agents](https://github.com/livekit/agents) | 15.7K | 2 | [#7468](https://github.com/livekit/agents/pull/7468) · [#7470](https://github.com/livekit/agents/pull/7470) |
 | [neuml/txtai](https://github.com/neuml/txtai) | 13.9K | 2 | [#1325](https://github.com/neuml/txtai/pull/1325) · [#1323](https://github.com/neuml/txtai/pull/1323) |
 | [TencentCloud/Octop](https://github.com/TencentCloud/Octop) | 13.6K | 1 | [#1150](https://github.com/TencentCloud/Octop/pull/1150) |
 | [siderolabs/talos](https://github.com/siderolabs/talos) | 11.7K | 2 | [#15255](https://github.com/siderolabs/talos/pull/15255) · [#15271](https://github.com/siderolabs/talos/pull/15271) |
@@ -229,7 +229,7 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 | [aio-libs/aiohttp](https://github.com/aio-libs/aiohttp) | 16.6K | 2 | [#14679](https://github.com/aio-libs/aiohttp/pull/14679) · [#14681](https://github.com/aio-libs/aiohttp/pull/14681) |
 | [modelscope/ms-swift](https://github.com/modelscope/ms-swift) | 16.3K | 3 | [#10251](https://github.com/modelscope/ms-swift/pull/10251) · [#10264](https://github.com/modelscope/ms-swift/pull/10264) · [#10266](https://github.com/modelscope/ms-swift/pull/10266) |
 | [encode/httpx](https://github.com/encode/httpx) | 16.0K | 2 | [#3914](https://github.com/encode/httpx/pull/3914) · [#3916](https://github.com/encode/httpx/pull/3916) |
-| [livekit/agents](https://github.com/livekit/agents) | 15.6K | 5 | [#7619](https://github.com/livekit/agents/pull/7619) · [#9067](https://github.com/livekit/agents/pull/9067) · [#9069](https://github.com/livekit/agents/pull/9069) · [#9070](https://github.com/livekit/agents/pull/9070) · [#9071](https://github.com/livekit/agents/pull/9071) |
+| [livekit/agents](https://github.com/livekit/agents) | 15.7K | 5 | [#7619](https://github.com/livekit/agents/pull/7619) · [#9067](https://github.com/livekit/agents/pull/9067) · [#9069](https://github.com/livekit/agents/pull/9069) · [#9070](https://github.com/livekit/agents/pull/9070) · [#9071](https://github.com/livekit/agents/pull/9071) |
 | [oauth2-proxy/oauth2-proxy](https://github.com/oauth2-proxy/oauth2-proxy) | 15.5K | 1 | [#3636](https://github.com/oauth2-proxy/oauth2-proxy/pull/3636) |
 | [thanos-io/thanos](https://github.com/thanos-io/thanos) | 14.3K | 1 | [#9198](https://github.com/thanos-io/thanos/pull/9198) |
 | [redis/redis-py](https://github.com/redis/redis-py) | 13.7K | 1 | [#4750](https://github.com/redis/redis-py/pull/4750) |
@@ -240,4 +240,4 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 
 ---
 
-<sub>Rendered by [`scripts/build_readme.py`](scripts/build_readme.py) from the GitHub API &mdash; the lab table reads each repository's live description, the PR tables read the search API &mdash; and refreshed by [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml) &middot; record last changed 2026-12-18 17:41 UTC.</sub>
+<sub>Rendered by [`scripts/build_readme.py`](scripts/build_readme.py) from the GitHub API &mdash; the lab table reads each repository's live description, the PR tables read the search API &mdash; and refreshed by [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml) &middot; record last changed 2026-12-18 21:55 UTC.</sub>
