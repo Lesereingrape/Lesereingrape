@@ -4,7 +4,7 @@
 
 **Focus** &middot; AI agent runtimes and their memory subsystems &middot; multi-agent orchestration &middot; MCP and tool plumbing &middot; multimodal agents &middot; inference runtimes and GPU kernel lowering &middot; Python
 
-<p align="left"> ![OWN LABS 19](https://img.shields.io/badge/OWN__LABS-19-bc8cff?style=flat-square&labelColor=1b1f24&color=bc8cff&logo=flask&logoColor=white) ![MERGED PRs 108](https://img.shields.io/badge/MERGED__PRs-108-4c8bf5?style=flat-square&labelColor=1b1f24&color=4c8bf5&logo=github&logoColor=white) ![COMPANY PROJECTS 14](https://img.shields.io/badge/COMPANY__PROJECTS-14-3fb950?style=flat-square&labelColor=1b1f24&color=3fb950&logo=building&logoColor=white) ![UPSTREAM STARS 809.4K](https://img.shields.io/badge/UPSTREAM__STARS-809.4K-e3b341?style=flat-square&labelColor=1b1f24&color=e3b341&logo=star&logoColor=white)</p>
+<p align="left"> ![OWN LABS 19](https://img.shields.io/badge/OWN__LABS-19-bc8cff?style=flat-square&labelColor=1b1f24&color=bc8cff&logo=flask&logoColor=white) ![MERGED PRs 108](https://img.shields.io/badge/MERGED__PRs-108-4c8bf5?style=flat-square&labelColor=1b1f24&color=4c8bf5&logo=github&logoColor=white) ![COMPANY PROJECTS 14](https://img.shields.io/badge/COMPANY__PROJECTS-14-3fb950?style=flat-square&labelColor=1b1f24&color=3fb950&logo=building&logoColor=white) ![UPSTREAM STARS 809.5K](https://img.shields.io/badge/UPSTREAM__STARS-809.5K-e3b341?style=flat-square&labelColor=1b1f24&color=e3b341&logo=star&logoColor=white)</p>
 
 ## Labs I built
 
@@ -76,8 +76,8 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 | [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent) | 17.2K | 1 | [#3722](https://github.com/The-PR-Agent/pr-agent/pull/3722) |
 | [modelscope/ms-swift](https://github.com/modelscope/ms-swift) | 16.4K | 5 | [#10245](https://github.com/modelscope/ms-swift/pull/10245) · [#10248](https://github.com/modelscope/ms-swift/pull/10248) · [#10247](https://github.com/modelscope/ms-swift/pull/10247) · [#10250](https://github.com/modelscope/ms-swift/pull/10250) · [#10246](https://github.com/modelscope/ms-swift/pull/10246) |
 | [livekit/agents](https://github.com/livekit/agents) | 16.0K | 2 | [#7468](https://github.com/livekit/agents/pull/7468) · [#7470](https://github.com/livekit/agents/pull/7470) |
-| [neuml/txtai](https://github.com/neuml/txtai) | 13.9K | 2 | [#1325](https://github.com/neuml/txtai/pull/1325) · [#1323](https://github.com/neuml/txtai/pull/1323) |
 | [TencentCloud/Octop](https://github.com/TencentCloud/Octop) | 13.9K | 1 | [#1150](https://github.com/TencentCloud/Octop/pull/1150) |
+| [neuml/txtai](https://github.com/neuml/txtai) | 13.9K | 2 | [#1325](https://github.com/neuml/txtai/pull/1325) · [#1323](https://github.com/neuml/txtai/pull/1323) |
 | [siderolabs/talos](https://github.com/siderolabs/talos) | 11.8K | 2 | [#15255](https://github.com/siderolabs/talos/pull/15255) · [#15271](https://github.com/siderolabs/talos/pull/15271) |
 
 **Also merged, kept off the featured tables:** 54 pull requests across 14 projects &mdash; `HKUDS/nanobot`, `AstrBotDevs/AstrBot`, `zhayujie/CowAgent`, `HKUDS/LightRAG`, `andrewyng/openworker`, `StarTrail-org/LEANN`, `mrexodia/ida-pro-mcp`, `MervinPraison/PraisonAI`, `strands-agents/harness-sdk`, `prometheus/client_python`, `QwenLM/Qwen-MM-Plugins`, `envoyproxy/gateway`, `microsoft/agent-framework`, `iot-hackathon-2026-teamESGenius/iot_hackathon_2026_mannings`. Company-backed work above 10,000 stars is what this page features; this line exists so the totals still add up.
@@ -224,7 +224,7 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 | [agno-agi/agno](https://github.com/agno-agi/agno) | 43.6K | 7 | [#10281](https://github.com/agno-agi/agno/pull/10281) · [#10287](https://github.com/agno-agi/agno/pull/10287) · [#10297](https://github.com/agno-agi/agno/pull/10297) · [#10301](https://github.com/agno-agi/agno/pull/10301) · [#10320](https://github.com/agno-agi/agno/pull/10320) · [#10323](https://github.com/agno-agi/agno/pull/10323) · [#10325](https://github.com/agno-agi/agno/pull/10325) |
 | [python-poetry/poetry](https://github.com/python-poetry/poetry) | 34.4K | 1 | [#11327](https://github.com/python-poetry/poetry/pull/11327) |
 | [locustio/locust](https://github.com/locustio/locust) | 28.4K | 7 | [#3651](https://github.com/locustio/locust/pull/3651) · [#3652](https://github.com/locustio/locust/pull/3652) · [#3659](https://github.com/locustio/locust/pull/3659) · [#3660](https://github.com/locustio/locust/pull/3660) · [#3661](https://github.com/locustio/locust/pull/3661) · [#3662](https://github.com/locustio/locust/pull/3662) · [#3663](https://github.com/locustio/locust/pull/3663) |
-| [valkey-io/valkey](https://github.com/valkey-io/valkey) | 28.1K | 1 | [#6017](https://github.com/valkey-io/valkey/pull/6017) |
+| [valkey-io/valkey](https://github.com/valkey-io/valkey) | 28.2K | 1 | [#6017](https://github.com/valkey-io/valkey/pull/6017) |
 | [confident-ai/deepeval](https://github.com/confident-ai/deepeval) | 20.4K | 5 | [#3377](https://github.com/confident-ai/deepeval/pull/3377) · [#3406](https://github.com/confident-ai/deepeval/pull/3406) · [#4007](https://github.com/confident-ai/deepeval/pull/4007) · [#4008](https://github.com/confident-ai/deepeval/pull/4008) · [#4032](https://github.com/confident-ai/deepeval/pull/4032) |
 | [argoproj/argo-workflows](https://github.com/argoproj/argo-workflows) | 17.2K | 1 | [#18008](https://github.com/argoproj/argo-workflows/pull/18008) |
 | [aio-libs/aiohttp](https://github.com/aio-libs/aiohttp) | 16.7K | 2 | [#14679](https://github.com/aio-libs/aiohttp/pull/14679) · [#14681](https://github.com/aio-libs/aiohttp/pull/14681) |
@@ -241,4 +241,4 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 
 ---
 
-<sub>Rendered by [`scripts/build_readme.py`](scripts/build_readme.py) from the GitHub API &mdash; the lab table reads each repository's live description, the PR tables read the search API &mdash; and refreshed by [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml) &middot; record last changed 2026-12-23 13:41 UTC.</sub>
+<sub>Rendered by [`scripts/build_readme.py`](scripts/build_readme.py) from the GitHub API &mdash; the lab table reads each repository's live description, the PR tables read the search API &mdash; and refreshed by [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml) &middot; record last changed 2026-12-23 20:38 UTC.</sub>
