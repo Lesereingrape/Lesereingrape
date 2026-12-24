@@ -214,7 +214,7 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 
 ## In review right now
 
-60 open pull requests of mine are waiting on a maintainer. Only company-backed projects above 10,000 stars are listed here; the rest are counted in the line below.
+63 open pull requests of mine are waiting on a maintainer. Only company-backed projects above 10,000 stars are listed here; the rest are counted in the line below.
 
 | Project | Stars | Open | Pull requests |
 | --- | ---: | ---: | --- |
@@ -236,9 +236,9 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 | [TencentCloud/Octop](https://github.com/TencentCloud/Octop) | 13.9K | 3 | [#1147](https://github.com/TencentCloud/Octop/pull/1147) · [#3456](https://github.com/TencentCloud/Octop/pull/3456) · [#3487](https://github.com/TencentCloud/Octop/pull/3487) |
 | [redis/redis-py](https://github.com/redis/redis-py) | 13.7K | 1 | [#4750](https://github.com/redis/redis-py/pull/4750) |
 
-**Also open, kept off the featured tables:** 16 pull requests across 8 projects &mdash; `AstrBotDevs/AstrBot`, `mrexodia/ida-pro-mcp`, `kyverno/kyverno`, `fluent/fluent-bit`, `opencost/opencost`, `argoproj/argo-rollouts`, `prometheus/client_js`, `prometheus/common`. Company-backed work above 10,000 stars is what this page features; this line exists so the totals still add up.
+**Also open, kept off the featured tables:** 19 pull requests across 9 projects &mdash; `AstrBotDevs/AstrBot`, `mrexodia/ida-pro-mcp`, `kyverno/kyverno`, `fluent/fluent-bit`, `opencost/opencost`, `argoproj/argo-rollouts`, `prometheus/client_js`, `NVlabs/kda`, `prometheus/common`. Company-backed work above 10,000 stars is what this page features; this line exists so the totals still add up.
 
 
 ---
 
-<sub>Rendered by [`scripts/build_readme.py`](scripts/build_readme.py) from the GitHub API &mdash; the lab table reads each repository's live description, the PR tables read the search API &mdash; and refreshed by [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml) &middot; record last changed 2026-12-23 20:38 UTC.</sub>
+<sub>Rendered by [`scripts/build_readme.py`](scripts/build_readme.py) from the GitHub API &mdash; the lab table reads each repository's live description, the PR tables read the search API &mdash; and refreshed by [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml) &middot; record last changed 2026-12-24 01:24 UTC.</sub>
