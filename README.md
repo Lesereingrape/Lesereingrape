@@ -4,7 +4,7 @@
 
 **Focus** &middot; AI agent runtimes and their memory subsystems &middot; multi-agent orchestration &middot; MCP and tool plumbing &middot; multimodal agents &middot; inference runtimes and GPU kernel lowering &middot; Python
 
-<p align="left"> ![OWN LABS 19](https://img.shields.io/badge/OWN__LABS-19-bc8cff?style=flat-square&labelColor=1b1f24&color=bc8cff&logo=flask&logoColor=white) ![MERGED PRs 109](https://img.shields.io/badge/MERGED__PRs-109-4c8bf5?style=flat-square&labelColor=1b1f24&color=4c8bf5&logo=github&logoColor=white) ![COMPANY PROJECTS 14](https://img.shields.io/badge/COMPANY__PROJECTS-14-3fb950?style=flat-square&labelColor=1b1f24&color=3fb950&logo=building&logoColor=white) ![UPSTREAM STARS 810.1K](https://img.shields.io/badge/UPSTREAM__STARS-810.1K-e3b341?style=flat-square&labelColor=1b1f24&color=e3b341&logo=star&logoColor=white)</p>
+<p align="left"> ![OWN LABS 19](https://img.shields.io/badge/OWN__LABS-19-bc8cff?style=flat-square&labelColor=1b1f24&color=bc8cff&logo=flask&logoColor=white) ![MERGED PRs 109](https://img.shields.io/badge/MERGED__PRs-109-4c8bf5?style=flat-square&labelColor=1b1f24&color=4c8bf5&logo=github&logoColor=white) ![COMPANY PROJECTS 14](https://img.shields.io/badge/COMPANY__PROJECTS-14-3fb950?style=flat-square&labelColor=1b1f24&color=3fb950&logo=building&logoColor=white) ![UPSTREAM STARS 810.2K](https://img.shields.io/badge/UPSTREAM__STARS-810.2K-e3b341?style=flat-square&labelColor=1b1f24&color=e3b341&logo=star&logoColor=white)</p>
 
 ## Labs I built
 
@@ -215,13 +215,13 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 
 ## In review right now
 
-70 open pull requests of mine are waiting on a maintainer. Only company-backed projects above 10,000 stars are listed here; the rest are counted in the line below.
+71 open pull requests of mine are waiting on a maintainer. Only company-backed projects above 10,000 stars are listed here; the rest are counted in the line below.
 
 | Project | Stars | Open | Pull requests |
 | --- | ---: | ---: | --- |
 | [ansible/ansible](https://github.com/ansible/ansible) | 72.1K | 1 | [#88040](https://github.com/ansible/ansible/pull/88040) |
 | [traefik/traefik](https://github.com/traefik/traefik) | 66.2K | 2 | [#14566](https://github.com/traefik/traefik/pull/14566) · [#14567](https://github.com/traefik/traefik/pull/14567) |
-| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 62.2K | 1 | [#11252](https://github.com/crewAIInc/crewAI/pull/11252) |
+| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 62.3K | 1 | [#11252](https://github.com/crewAIInc/crewAI/pull/11252) |
 | [run-llama/llama_index](https://github.com/run-llama/llama_index) | 53.4K | 2 | [#23244](https://github.com/run-llama/llama_index/pull/23244) · [#23248](https://github.com/run-llama/llama_index/pull/23248) |
 | [agno-agi/agno](https://github.com/agno-agi/agno) | 43.6K | 7 | [#10281](https://github.com/agno-agi/agno/pull/10281) · [#10287](https://github.com/agno-agi/agno/pull/10287) · [#10297](https://github.com/agno-agi/agno/pull/10297) · [#10301](https://github.com/agno-agi/agno/pull/10301) · [#10320](https://github.com/agno-agi/agno/pull/10320) · [#10323](https://github.com/agno-agi/agno/pull/10323) · [#10325](https://github.com/agno-agi/agno/pull/10325) |
 | [python-poetry/poetry](https://github.com/python-poetry/poetry) | 34.4K | 1 | [#11327](https://github.com/python-poetry/poetry/pull/11327) |
@@ -238,9 +238,9 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 | [TencentCloud/Octop](https://github.com/TencentCloud/Octop) | 14.0K | 2 | [#1147](https://github.com/TencentCloud/Octop/pull/1147) · [#3456](https://github.com/TencentCloud/Octop/pull/3456) |
 | [redis/redis-py](https://github.com/redis/redis-py) | 13.7K | 1 | [#4750](https://github.com/redis/redis-py/pull/4750) |
 
-**Also open, kept off the featured tables:** 25 pull requests across 9 projects &mdash; `AstrBotDevs/AstrBot`, `mrexodia/ida-pro-mcp`, `kyverno/kyverno`, `fluent/fluent-bit`, `opencost/opencost`, `argoproj/argo-rollouts`, `prometheus/client_js`, `NVlabs/kda`, `prometheus/common`. Company-backed work above 10,000 stars is what this page features; this line exists so the totals still add up.
+**Also open, kept off the featured tables:** 26 pull requests across 9 projects &mdash; `AstrBotDevs/AstrBot`, `mrexodia/ida-pro-mcp`, `kyverno/kyverno`, `fluent/fluent-bit`, `opencost/opencost`, `argoproj/argo-rollouts`, `prometheus/client_js`, `NVlabs/kda`, `prometheus/common`. Company-backed work above 10,000 stars is what this page features; this line exists so the totals still add up.
 
 
 ---
 
-<sub>Rendered by [`scripts/build_readme.py`](scripts/build_readme.py) from the GitHub API &mdash; the lab table reads each repository's live description, the PR tables read the search API &mdash; and refreshed by [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml) &middot; record last changed 2026-12-25 10:23 UTC.</sub>
+<sub>Rendered by [`scripts/build_readme.py`](scripts/build_readme.py) from the GitHub API &mdash; the lab table reads each repository's live description, the PR tables read the search API &mdash; and refreshed by [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml) &middot; record last changed 2026-12-25 18:41 UTC.</sub>
