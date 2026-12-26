@@ -215,7 +215,7 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 
 ## In review right now
 
-71 open pull requests of mine are waiting on a maintainer. Only company-backed projects above 10,000 stars are listed here; the rest are counted in the line below.
+69 open pull requests of mine are waiting on a maintainer. Only company-backed projects above 10,000 stars are listed here; the rest are counted in the line below.
 
 | Project | Stars | Open | Pull requests |
 | --- | ---: | ---: | --- |
@@ -225,7 +225,7 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 | [run-llama/llama_index](https://github.com/run-llama/llama_index) | 53.4K | 2 | [#23244](https://github.com/run-llama/llama_index/pull/23244) · [#23248](https://github.com/run-llama/llama_index/pull/23248) |
 | [agno-agi/agno](https://github.com/agno-agi/agno) | 43.6K | 7 | [#10281](https://github.com/agno-agi/agno/pull/10281) · [#10287](https://github.com/agno-agi/agno/pull/10287) · [#10297](https://github.com/agno-agi/agno/pull/10297) · [#10301](https://github.com/agno-agi/agno/pull/10301) · [#10320](https://github.com/agno-agi/agno/pull/10320) · [#10323](https://github.com/agno-agi/agno/pull/10323) · [#10325](https://github.com/agno-agi/agno/pull/10325) |
 | [python-poetry/poetry](https://github.com/python-poetry/poetry) | 34.4K | 1 | [#11327](https://github.com/python-poetry/poetry/pull/11327) |
-| [locustio/locust](https://github.com/locustio/locust) | 28.4K | 7 | [#3651](https://github.com/locustio/locust/pull/3651) · [#3652](https://github.com/locustio/locust/pull/3652) · [#3659](https://github.com/locustio/locust/pull/3659) · [#3660](https://github.com/locustio/locust/pull/3660) · [#3661](https://github.com/locustio/locust/pull/3661) · [#3662](https://github.com/locustio/locust/pull/3662) · [#3663](https://github.com/locustio/locust/pull/3663) |
+| [locustio/locust](https://github.com/locustio/locust) | 28.4K | 5 | [#3651](https://github.com/locustio/locust/pull/3651) · [#3659](https://github.com/locustio/locust/pull/3659) · [#3661](https://github.com/locustio/locust/pull/3661) · [#3662](https://github.com/locustio/locust/pull/3662) · [#3663](https://github.com/locustio/locust/pull/3663) |
 | [valkey-io/valkey](https://github.com/valkey-io/valkey) | 28.2K | 1 | [#6017](https://github.com/valkey-io/valkey/pull/6017) |
 | [confident-ai/deepeval](https://github.com/confident-ai/deepeval) | 20.5K | 5 | [#3377](https://github.com/confident-ai/deepeval/pull/3377) · [#3406](https://github.com/confident-ai/deepeval/pull/3406) · [#4007](https://github.com/confident-ai/deepeval/pull/4007) · [#4008](https://github.com/confident-ai/deepeval/pull/4008) · [#4032](https://github.com/confident-ai/deepeval/pull/4032) |
 | [argoproj/argo-workflows](https://github.com/argoproj/argo-workflows) | 17.2K | 1 | [#18008](https://github.com/argoproj/argo-workflows/pull/18008) |
@@ -243,4 +243,4 @@ Repositories run by a company or product organisation, each with 10,000+ stars, 
 
 ---
 
-<sub>Rendered by [`scripts/build_readme.py`](scripts/build_readme.py) from the GitHub API &mdash; the lab table reads each repository's live description, the PR tables read the search API &mdash; and refreshed by [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml) &middot; record last changed 2026-12-26 17:38 UTC.</sub>
+<sub>Rendered by [`scripts/build_readme.py`](scripts/build_readme.py) from the GitHub API &mdash; the lab table reads each repository's live description, the PR tables read the search API &mdash; and refreshed by [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml) &middot; record last changed 2026-12-26 21:45 UTC.</sub>
